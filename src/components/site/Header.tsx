@@ -47,7 +47,7 @@ export function Header() {
 
   return (
     <header className={cn("fixed inset-x-0 top-0 z-40 transition-all duration-500", scrolled ? "bg-ivory/90 backdrop-blur-md border-b border-taupe/40" : "bg-transparent")}>
-      <div className="container-x flex h-18 md:h-20 items-center justify-between gap-6 py-4">
+      <div className="container-x flex h-[4.5rem] md:h-20 items-center justify-between gap-6 py-4">
         <Link to="/" className="font-display text-2xl tracking-tight text-ink" aria-label="The Samvora — home">The Samvora<span className="text-ink/40">.</span></Link>
         <nav aria-label="Main" className="hidden lg:block">
           <ul className="flex items-center gap-8 text-sm font-medium">
@@ -59,7 +59,7 @@ export function Header() {
       </div>
       {open && (
         <div id="mobile-nav" ref={drawerRef} role="dialog" aria-modal="true" aria-label="Menu" className="on-dark fixed inset-0 z-50 flex flex-col bg-ink text-ivory animate-in fade-in duration-300 lg:hidden">
-          <div className="container-x flex h-18 items-center justify-between py-4">
+          <div className="container-x flex h-[4.5rem] items-center justify-between py-4">
             <span className="font-display text-2xl">The Samvora</span>
             <button type="button" className="grid size-11 place-items-center rounded-full border border-ivory/30" aria-label="Close menu" onClick={() => setOpen(false)}><X aria-hidden className="size-5" /></button>
           </div>
